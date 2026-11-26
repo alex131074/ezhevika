@@ -1,2 +1,0 @@
-# ezhevika
-Сайт: Ezhevika
